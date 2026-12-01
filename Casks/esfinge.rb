@@ -7,10 +7,10 @@
 # Apolo, y con la forma de hoy: el `postflight do` de antes está obsoleto desde Homebrew 7 y
 # `--no-quarantine` ya no existe.
 cask "esfinge" do
-  version "2.81.1"
-  sha256 "61a2a00c2f6fec38c099f85386acde921cc12042187fb56c3efd83fd63f112d0"
+  version "2.82.0"
+  sha256 "2a4bc73989c3194c54e81af032a077e0dd803890a0ca3762dc73f22c13129567"
 
-  url "https://github.com/webcafeina/esfinge/releases/download/v#{version}/Esfinge-2.81.1.dmg"
+  url "https://github.com/webcafeina/esfinge/releases/download/v#{version}/Esfinge-2.82.0.dmg"
   name "Esfinge"
   desc "Cifra y descifra contraseñas y ficheros con una clave"
   homepage "https://esfinge.webcafeina.com/"
