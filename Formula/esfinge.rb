@@ -17,7 +17,7 @@
 class Esfinge < Formula
   desc "Cifra y descifra contraseñas y ficheros con una clave"
   homepage "https://esfinge.webcafeina.com/"
-  version "2.94.0"
+  version "2.95.0"
   license :cannot_represent
 
   livecheck do
@@ -27,23 +27,23 @@ class Esfinge < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/webcafeina/esfinge/releases/download/v2.94.0/esfinge-2.94.0-darwin-arm64"
-      sha256 "2cd1713446f1bf4a8bd7bc8ab9c5f3e317dd3275f873e682fa3c9e312baaa2a6"
+      url "https://github.com/webcafeina/esfinge/releases/download/v2.95.0/esfinge-2.95.0-darwin-arm64"
+      sha256 "8c1a9041be745617b978226f188587c91a3c24e97513dfbbcf6f99a9fd3b92bb"
     end
     on_intel do
-      url "https://github.com/webcafeina/esfinge/releases/download/v2.94.0/esfinge-2.94.0-darwin-amd64"
-      sha256 "bd7fc2b84688760383dbdc4f6b9da9854f375ec792f804d900c39ce0c742713b"
+      url "https://github.com/webcafeina/esfinge/releases/download/v2.95.0/esfinge-2.95.0-darwin-amd64"
+      sha256 "ac50976cf866a208cabd8060c1b715846df1ed02d02d219f82fbaf466e1a9f6c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/webcafeina/esfinge/releases/download/v2.94.0/esfinge-2.94.0-linux-arm64"
-      sha256 "ad73442b4f61683f996447d42ef838ef8696745072c9bf35d1824a31bb757144"
+      url "https://github.com/webcafeina/esfinge/releases/download/v2.95.0/esfinge-2.95.0-linux-arm64"
+      sha256 "136bc75c0c0d4c94ca6a3c1ce65b1fca5a1c3dea1995997496a6d977a1876b69"
     end
     on_intel do
-      url "https://github.com/webcafeina/esfinge/releases/download/v2.94.0/esfinge-2.94.0-linux-amd64"
-      sha256 "2f09aee9cd0639e14d448c59bff66e46c1f2b58010a72875949d505bf485598b"
+      url "https://github.com/webcafeina/esfinge/releases/download/v2.95.0/esfinge-2.95.0-linux-amd64"
+      sha256 "5778dd3aae16eda96df33dbe462f21ce709197c676dc90b6e4c094bd9f244df7"
     end
   end
 
